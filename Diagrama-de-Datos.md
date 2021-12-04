@@ -1,1 +1,0 @@
-Modelo de Entidades del proyecto
